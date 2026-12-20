@@ -97,6 +97,13 @@ pip install -r requirements.txt
 streamlit run st_seapower.py
 ```
 
+### Zero-Cold-Start Web Edition (`web/` — Cloudflare Pages Ready)
+A pure client-side HTML/CSS/JS edition with 1:1 algorithmic parity to the Python source code is included under `web/` (zero backend, zero cold start):
+```bash
+python3 -m http.server 8080 --directory web
+```
+Deploy directly to **Cloudflare Pages** by connecting this repository and setting **Build output directory** to `web` (leave Build command empty), or launch via the unified [PHSL Simulators Portal](https://github.com/pystrategylab/phsl-simulators).
+
 ### Project Structure
 ```text
 seapower/
@@ -104,6 +111,7 @@ seapower/
 ├── requirements.txt    # Python dependencies (streamlit, mesa==2.2.1, matplotlib, pandas, numpy)
 ├── packages.txt        # System font package for CJK chart rendering on Linux
 ├── LICENSE             # MIT License
+├── web/                # Zero-cold-start static HTML/CSS/JS edition (Cloudflare Pages)
 └── README.md           # Documentation
 ```
 
