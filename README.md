@@ -1,14 +1,3 @@
----
-title: Sea Power Simulation
-emoji: ⚓
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.35.0
-app_file: st_seapower.py
-pinned: false
----
-
 # P002: Sea Power — Command of the Sea & Strategic Overextension
 
 [![PHSL Series](https://img.shields.io/badge/PHSL_Series-P002-1f4e5f.svg)](https://www.pystrategylab.com/freehistorysimulator)
@@ -21,7 +10,7 @@ pinned: false
 > *"Whoever rules the waves rules the trade of the world; whoever rules the trade rules the wealth of the world."*  
 > — Alfred Thayer Mahan, *The Influence of Sea Power upon History* (1890)
 
-**Portal & Demo:** [PHSL Lab Portal](https://www.pystrategylab.com/freehistorysimulator) · [Hugging Face Spaces](https://huggingface.co/spaces/Pystrategylab/seapower)
+**Lab Portal:** [PHSL Free Historical Strategy Simulators](https://www.pystrategylab.com/freehistorysimulator)
 
 ---
 
@@ -115,7 +104,7 @@ seapower/
 ├── requirements.txt    # Python dependencies (streamlit, mesa==2.2.1, matplotlib, pandas, numpy)
 ├── packages.txt        # System font package for CJK chart rendering on Linux
 ├── LICENSE             # MIT License
-└── README.md           # Documentation & Hugging Face Space metadata
+└── README.md           # Documentation
 ```
 
 ---
